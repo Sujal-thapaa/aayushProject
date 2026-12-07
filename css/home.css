@@ -1,54 +1,193 @@
-.hero, .hero-actions {
-    display: flex;
-}
-
-/* Home page: soft lavender background behind the introduction. */
-main {
-    background: linear-gradient(180deg, #f7f6fc 0%, #eceaf8 100%);
-}
-
+/* Home page hero: background photo with the logo's navy-to-purple color over it. */
 .hero {
-    padding: 55px 0;
-    align-items: center;
-    gap: 45px;
+    position: relative;
+    padding: 110px 0 130px;
+    background: linear-gradient(90deg, rgba(19, 37, 94, 0.95) 0%, rgba(59, 47, 122, 0.85) 45%, rgba(106, 70, 168, 0.35) 100%), url("../images/hero.jpg") center / cover;
+    color: white;
 }
 
 .hero h1 {
-    font-size: 3em;
-    margin: 20px 0;
-}
-
-/* Two equal columns: text on the left, photo on the right. */
-.hero-copy, .hero-photo {
-    flex: 1;
+    font-size: 3.4em;
+    margin: 14px 0 20px;
 }
 
 .hero-copy > p {
-    max-width: 440px;
-    margin-bottom: 25px;
+    max-width: 520px;
+    color: #e4e6f6;
+    font-size: 17px;
 }
 
-.hero-copy .location {
-    font-size: 11px;
-    letter-spacing: 1px;
+.hero .location, .eyebrow {
+    font-size: 12px;
     font-weight: bold;
-    color: #6a46a8;
+    letter-spacing: 2px;
+    color: #c9b8f0;
 }
 
 .hero-actions {
-    gap: 12px;
+    display: flex;
+    gap: 14px;
+    margin-top: 30px;
 }
 
-/* Photo framed in navy to match the logo. */
-.hero-photo img {
-    width: 100%;
-    height: auto;
+.button.light {
+    background-color: white;
+    border-color: white;
+    color: #13255e;
+    font-weight: bold;
+}
+
+.button.light:hover {
+    background-color: #ecebf8;
+}
+
+.button.outline {
+    background-color: transparent;
+    border-color: white;
+    color: white;
+}
+
+.button.outline:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.hero-credit {
+    position: absolute;
+    right: 20px;
+    top: 12px;
+    margin: 0;
+    font-size: 11px;
+    color: #c5c8de;
+}
+
+/* Fact strip overlaps the bottom of the hero. */
+.stats {
+    display: flex;
+    position: relative;
+    margin-top: -55px;
+    padding: 26px 0;
+    background-color: white;
+    border-top: 4px solid #6a46a8;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(19, 37, 94, 0.15);
+}
+
+.stats div {
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid #dfe1ef;
+}
+
+.stats div:last-child {
+    border-right: none;
+}
+
+.stats strong {
     display: block;
-    border-radius: 6px;
-    border: 4px solid #13255e;
-    box-sizing: border-box;
+    font-size: 40px;
+    color: #13255e;
 }
 
-.photo-caption {
-    margin-top: 8px;
+.stats span {
+    color: #4a5275;
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    color: #6a46a8;
+}
+
+/* Four cause tiles: photo on top, name and short text below. */
+.cause-grid {
+    display: flex;
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.cause-tile {
+    flex: 1;
+    overflow: hidden;
+    background-color: white;
+    border: 1px solid #d9dcee;
+    border-bottom: 4px solid #13255e;
+    border-radius: 8px;
+}
+
+
+.cause-tile img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.cause-name {
+    display: block;
+    padding: 18px 20px 6px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #13255e;
+}
+
+.cause-text {
+    display: block;
+    padding: 0 20px 22px;
+    font-size: 14px;
+    color: #4a5275;
+}
+
+/* How-it-works band: photo on the left, numbered steps on the right. */
+.about-band {
+    padding: 70px 0;
+    background-color: #eceaf8;
+}
+
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-row img {
+    width: 520px;
+    height: auto;
+    border-radius: 8px;
+    border: 4px solid #13255e;
+}
+
+.about-copy {
+    flex: 1;
+}
+
+.how-list {
+    padding-left: 22px;
+}
+
+.how-list li {
+    margin: 14px 0;
+    color: #4a5275;
+}
+
+.how-list strong {
+    color: #13255e;
+}
+
+.cta {
+    padding: 50px;
+    text-align: center;
+    background: linear-gradient(135deg, #13255e 0%, #3b2f7a 60%, #6a46a8 100%);
+    border-radius: 10px;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta p {
+    margin: 0 0 26px;
+    color: #e4e6f6;
+}
+
+.cta .button {
+    margin: 0 6px;
 }
