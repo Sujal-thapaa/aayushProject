@@ -1,0 +1,31 @@
+/* About page: navy-to-purple band, like the sky in the logo. */
+.about-section {
+    padding: 55px 0;
+    background-color: #13255e;
+    background: linear-gradient(135deg, #13255e 0%, #3b2f7a 60%, #6a46a8 100%);
+    color: white;
+}
+
+.about-section p {
+    max-width: 850px;
+    color: #e4e6f6;
+}
+
+.about-section a {
+    color: white;
+}
+
+/* Photo credits sit below the questions. */
+.credits-section {
+    padding-top: 0;
+}
+
+/* List of photographers and links. */
+.photo-credits {
+    padding-left: 20px;
+    font-size: 12px;
+}
+
+.photo-credits li {
+    margin: 8px 0;
+}

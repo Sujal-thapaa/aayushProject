@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Search local nonprofit volunteer opportunities in Monroe and West Monroe.">
+    <title>Opportunities | Ouachita Connect</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/opportunities.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/opportunities.js" defer></script>
+</head>
+<body>
+    <!-- Header with logo and navigation -->
+    <header>
+        <div class="container header-row">
+            <a class="brand" href="index.html"><img src="images/logo.png" alt="Ouachita Connect home" width="96" height="80"></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="opportunities.html" aria-current="page">Opportunities</a>
+                <a href="getting-started.html">Getting started</a>
+                <a href="plan.html">My plan (<span id="nav-count">0</span>)</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container section">
+            <h1>Local volunteer opportunities</h1>
+            <p>Explore organizations serving our area. Confirm current roles and schedules through their official pages.</p>
+            <!-- Search and filter controls -->
+            <form id="filter-form" class="filter-form">
+                <div class="form-field search-field">
+                    <label for="search">Search organizations or activities</label>
+                    <input type="search" id="search" placeholder="Try food, animals, or an organization">
+                </div>
+                <div class="form-field">
+                    <label for="cause">Cause</label>
+                    <select id="cause">
+                        <option value="all">All causes</option>
+                        <option>Food &amp; essentials</option>
+                        <option>Housing</option>
+                        <option>Animals</option>
+                        <option>Community</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="format">Type of activity</label>
+                    <select id="format">
+                        <option value="all">Any activity</option>
+                        <option value="hands">Hands-on service</option>
+                        <option value="group">With a group</option>
+                        <option value="drive">Organize a drive</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="sort">Sort by</label>
+                    <select id="sort">
+                        <option value="featured">Featured</option>
+                        <option value="az">Organization A–Z</option>
+                    </select>
+                </div>
+            </form>
+            <div class="filter-options">
+                <label><input type="checkbox" id="saved-only"> Show saved organizations only</label>
+                <button type="button" id="reset" class="text-button">Reset filters</button>
+            </div>
+            <p id="result-count" class="small-text" role="status"></p>
+            <!-- Cards are added here by js/opportunities.js -->
+            <div id="opportunity-grid" class="opportunity-grid"></div>
+            <div id="empty-results" class="empty-state">
+                <h3>No matching organizations</h3>
+                <p>Try a different search or reset the filters. Use Save on a card to keep it in your saved list.</p>
+                <button type="button" id="empty-reset">Show all organizations</button>
+            </div>
+            <p class="small-text directory-note">Independent student directory. Organization pages checked December 7, 2026. Photos illustrate volunteer activities and do not depict the listed local organizations.</p>
+            <noscript><p>JavaScript is needed for the directory. You can also visit <a href="https://volunteernela.org/">Volunteer NELA</a>.</p></noscript>
+        </section>
+
+        <!-- Details pop-up, filled in when View details is clicked -->
+        <div id="organization-details" class="details-overlay">
+            <div class="details-dialog" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+                <button type="button" id="close-x" class="close-x" aria-label="Close details">&times;</button>
+                <div id="detail-content"></div>
+                <div class="detail-actions">
+                    <button type="button" id="detail-plan">Plan a follow-up</button>
+                    <a id="detail-link" class="button secondary" href="#" target="_blank" rel="noopener">Official volunteer page (new tab)</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Ouachita Connect</strong> — CSCI 3030 Community Web Project</p>
+            <p class="small-text">Independent directory. Not affiliated with the listed organizations. <a href="about.html#photo-credits">Photo credits</a></p>
+        </div>
+    </footer>
+</body>
+</html>

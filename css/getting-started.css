@@ -1,0 +1,34 @@
+/* Getting-started page: lavender band behind the three steps. */
+.getting-started {
+    background-color: #eceaf8;
+    padding: 55px 0;
+}
+
+.steps {
+    display: flex;
+    gap: 20px;
+}
+
+/* Each step is a white card with a purple top bar. */
+.steps > div {
+    flex: 1;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #d9dcee;
+    border-top: 4px solid #6a46a8;
+    border-radius: 4px;
+}
+
+.steps h3 {
+    color: #13255e;
+    margin-top: 0;
+}
+
+.steps p {
+    font-size: 14px;
+}
+
+/* Buttons that lead to the next pages. */
+.next-links .button {
+    margin: 8px 10px 0 0;
+}

@@ -1,0 +1,54 @@
+.hero, .hero-actions {
+    display: flex;
+}
+
+/* Home page: soft lavender background behind the introduction. */
+main {
+    background: linear-gradient(180deg, #f7f6fc 0%, #eceaf8 100%);
+}
+
+.hero {
+    padding: 55px 0;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin: 20px 0;
+}
+
+/* Two equal columns: text on the left, photo on the right. */
+.hero-copy, .hero-photo {
+    flex: 1;
+}
+
+.hero-copy > p {
+    max-width: 440px;
+    margin-bottom: 25px;
+}
+
+.hero-copy .location {
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: #6a46a8;
+}
+
+.hero-actions {
+    gap: 12px;
+}
+
+/* Photo framed in navy to match the logo. */
+.hero-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    border: 4px solid #13255e;
+    box-sizing: border-box;
+}
+
+.photo-caption {
+    margin-top: 8px;
+}

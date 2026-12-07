@@ -1,0 +1,222 @@
+/* Opportunities page: search form, organization cards, and details pop-up. */
+.filter-form, .filter-options, .opportunity-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.opportunity-grid {
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.filter-form {
+    margin: 25px 0 16px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #d9dcee;
+    border-radius: 4px;
+    gap: 16px;
+}
+
+.form-field {
+    flex: 1;
+}
+
+.search-field {
+    flex: 2;
+}
+
+.filter-options {
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.filter-options label {
+    margin: 0;
+}
+
+/* Cards sit in rows of three. */
+.opportunity-card {
+    width: calc((100% - 48px) / 3);
+    box-sizing: border-box;
+    border: 1px solid #d9dcee;
+    border-radius: 4px;
+    background-color: white;
+    border-top: 4px solid #13255e;
+    overflow: hidden;
+}
+
+.opportunity-card:hover {
+    border-top-color: #6a46a8;
+}
+
+.opportunity-card > img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+.card-cause {
+    color: #6a46a8;
+    font-weight: bold;
+    font-size: 11px;
+    margin: 0 0 12px;
+}
+
+.card-body h3 {
+    font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 0 12px;
+}
+
+.org-name {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.card-body > p {
+    font-size: 13px;
+}
+
+.directory-note {
+    margin-top: 25px;
+}
+
+/* Details pop-up dims the page and shows one organization in a centered window. */
+.details-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(15, 31, 75, 0.65);
+}
+
+body.dialog-open {
+    overflow: hidden;
+}
+
+.details-dialog {
+    position: relative;
+    width: 860px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: white;
+    border-radius: 10px;
+    border-top: 6px solid #6a46a8;
+    box-shadow: 0 20px 60px rgba(15, 31, 75, 0.4);
+}
+
+.close-x {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+    color: #13255e;
+    font-size: 26px;
+    line-height: 40px;
+    box-shadow: 0 2px 8px rgba(15, 31, 75, 0.3);
+}
+
+.close-x:hover {
+    background-color: #ecebf8;
+}
+
+.detail-banner img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.detail-body {
+    padding: 28px 36px 8px;
+}
+
+.detail-body h2 {
+    font-size: 30px;
+    margin: 0 0 8px;
+    color: #13255e;
+}
+
+.detail-org {
+    margin: 0 0 24px;
+    font-weight: bold;
+    color: #13255e;
+}
+
+.detail-tag {
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 14px;
+    background-color: #ecebf8;
+    color: #6a46a8;
+    font-size: 13px;
+}
+
+/* Inside the pop-up: about text on the left, checklist on the right. */
+.detail-columns {
+    display: flex;
+    gap: 28px;
+}
+
+.detail-columns > div {
+    flex: 1;
+}
+
+.detail-columns h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+    color: #13255e;
+}
+
+.detail-columns p {
+    margin: 0;
+}
+
+.detail-checklist {
+    padding: 18px 20px;
+    background-color: #f1effa;
+    border-left: 4px solid #7d8fd6;
+    border-radius: 6px;
+}
+
+.detail-checklist ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.detail-checklist li {
+    margin: 8px 0;
+    color: #4a5275;
+}
+
+.detail-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 36px 30px;
+}
+
+
+.empty-state {
+    display: none;
+    padding: 35px;
+    background-color: #eceaf8;
+}

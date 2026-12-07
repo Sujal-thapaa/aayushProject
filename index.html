@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Find local nonprofit organizations and plan volunteer activities in Monroe and West Monroe.">
+    <title>Ouachita Connect | Local Volunteer Directory</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/common.js" defer></script>
+</head>
+<body>
+    <!-- Header with logo and navigation -->
+    <header>
+        <div class="container header-row">
+            <a class="brand" href="index.html"><img src="images/logo.png" alt="Ouachita Connect home" width="96" height="80"></a>
+            <nav>
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="opportunities.html">Opportunities</a>
+                <a href="getting-started.html">Getting started</a>
+                <a href="plan.html">My plan (<span id="nav-count">0</span>)</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Full-width introduction over a background photo -->
+        <section class="hero">
+            <div class="container hero-copy">
+                <p class="location">MONROE &amp; WEST MONROE, LOUISIANA</p>
+                <h1>Volunteer in Monroe<br>and West Monroe.</h1>
+                <p>Two cities on the banks of the Ouachita River, and one place to find where your time can help. Search local nonprofits, save the ones you care about, and plan your next step.</p>
+                <div class="hero-actions">
+                    <a class="button light" href="opportunities.html">Find opportunities</a>
+                    <a class="button outline" href="getting-started.html">How to get started</a>
+                </div>
+            </div>
+            <p class="hero-credit">Photo: Julia M Cameron / Pexels</p>
+        </section>
+
+        <div class="container">
+            <div class="stats">
+                <div><strong>6</strong><span>local organizations</span></div>
+                <div><strong>4</strong><span>causes to support</span></div>
+                <div><strong>3</strong><span>ways to get involved</span></div>
+                <div><strong>0</strong><span>accounts needed</span></div>
+            </div>
+        </div>
+
+        <!-- Cause tiles open the directory already filtered to that cause -->
+        <section class="container section">
+            <p class="eyebrow">WAYS TO HELP</p>
+            <h2>Choose a cause you care about</h2>
+            <div class="cause-grid">
+                <a class="cause-tile" href="opportunities.html?cause=Food%20%26%20essentials">
+                    <img src="images/food-packing.jpg" alt="" width="900" height="510">
+                    <span class="cause-name">Food &amp; essentials</span>
+                    <span class="cause-text">Pack food boxes, sort donations, and collect daily essentials.</span>
+                </a>
+                <a class="cause-tile" href="opportunities.html?cause=Housing">
+                    <img src="images/home-build.jpg" alt="" width="900" height="510">
+                    <span class="cause-name">Housing</span>
+                    <span class="cause-text">Help build safe, affordable homes with local families.</span>
+                </a>
+                <a class="cause-tile" href="opportunities.html?cause=Animals">
+                    <img src="images/animal-care.jpg" alt="" width="900" height="510">
+                    <span class="cause-name">Animals</span>
+                    <span class="cause-text">Support animal welfare events and learn about fostering.</span>
+                </a>
+                <a class="cause-tile" href="opportunities.html?cause=Community">
+                    <img src="images/food-drive.jpg" alt="" width="900" height="510">
+                    <span class="cause-name">Community</span>
+                    <span class="cause-text">Bring a class, team, or group together for service projects.</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- What the site does, beside a photo -->
+        <section class="about-band">
+            <div class="container about-row">
+                <img src="images/volunteers.jpg" alt="Volunteers preparing meals together" width="900" height="510">
+                <div class="about-copy">
+                    <p class="eyebrow">HOW OUACHITA CONNECT WORKS</p>
+                    <h2>From "I want to help" to a real next step</h2>
+                    <ol class="how-list">
+                        <li><strong>Search the directory.</strong> Filter by cause or type of activity, from hands-on service to organizing a drive.</li>
+                        <li><strong>Save your favorites.</strong> Keep a short list of the organizations that fit your time and interests.</li>
+                        <li><strong>Plan a follow-up.</strong> Add a dated reminder, then contact the organization through its official page.</li>
+                    </ol>
+                    <p class="small-text">Favorites and reminders stay in your browser. Nothing is sent to an organization.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section">
+            <div class="cta">
+                <h2>Ready to make a difference in the Twin Cities?</h2>
+                <p>Browse six local organizations and add your first reminder in a few minutes.</p>
+                <a class="button light" href="opportunities.html">Browse opportunities</a>
+                <a class="button outline" href="plan.html">Open my plan</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Ouachita Connect</strong> — CSCI 3030 Community Web Project</p>
+            <p class="small-text">Independent directory. Not affiliated with the listed organizations. <a href="about.html#photo-credits">Photo credits</a></p>
+        </div>
+    </footer>
+</body>
+</html>

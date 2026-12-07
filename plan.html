@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Keep personal follow-up reminders for local volunteer organizations.">
+    <title>My Plan | Ouachita Connect</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/plan.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/plan.js" defer></script>
+</head>
+<body>
+    <!-- Header with logo and navigation -->
+    <header>
+        <div class="container header-row">
+            <a class="brand" href="index.html"><img src="images/logo.png" alt="Ouachita Connect home" width="96" height="80"></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="opportunities.html">Opportunities</a>
+                <a href="getting-started.html">Getting started</a>
+                <a href="plan.html" aria-current="page">My plan (<span id="nav-count">0</span>)</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container section">
+            <h1>Your volunteer plan</h1>
+            <p>Keep track of the organizations you want to contact. Your plan stays in this browser.</p>
+            <div class="plan-layout">
+                <!-- Adds a personal reminder, not a volunteer registration -->
+                <form id="plan-form" class="plan-form">
+                    <h3>Add a follow-up reminder</h3>
+                    <label for="plan-org">Organization (required)</label>
+                    <select id="plan-org" required><option value="">Choose an organization</option></select>
+                    <label for="plan-date">Follow-up date (required)</label>
+                    <input type="date" id="plan-date" required>
+                    <label for="plan-action">Next action</label>
+                    <select id="plan-action">
+                        <option>Contact the organization</option>
+                        <option>Review volunteer requirements</option>
+                        <option>Organize a group or drive</option>
+                    </select>
+                    <label for="plan-note">Notes (optional)</label>
+                    <textarea id="plan-note" rows="3" maxlength="300" placeholder="Ask about a student group or an available shift"></textarea>
+                    <p class="small-text">This is a personal reminder. Register through the organization's official website.</p>
+                    <button type="submit">Add to my plan</button>
+                    <p id="plan-feedback" role="status"></p>
+                </form>
+                <!-- Reminder list, filled in by js/plan.js -->
+                <div class="plan-board">
+                    <h3>My next steps <span id="plan-count"></span></h3>
+                    <div id="plan-list"></div>
+                    <p id="empty-plan">No reminders yet. Choose an organization and date to add your first reminder.</p>
+                    <p id="storage-note" class="small-text">Saved in this browser. Clearing browser data removes your plan.</p>
+                    <button type="button" id="show-plan-text" class="secondary" disabled>Show plan as text</button>
+                    <div id="plan-text-area">
+                        <label for="plan-text">Select and copy this text to keep a separate copy</label>
+                        <textarea id="plan-text" rows="8" readonly></textarea>
+                    </div>
+                </div>
+            </div>
+            <noscript><p>JavaScript is needed for the planner.</p></noscript>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Ouachita Connect</strong> — CSCI 3030 Community Web Project</p>
+            <p class="small-text">Independent directory. Not affiliated with the listed organizations. <a href="about.html#photo-credits">Photo credits</a></p>
+        </div>
+    </footer>
+</body>
+</html>

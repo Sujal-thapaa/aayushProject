@@ -1,0 +1,72 @@
+/* My plan page: form on the left, reminder list on the right. */
+.plan-layout {
+    display: flex;
+    margin-top: 30px;
+    gap: 26px;
+}
+
+.plan-form, .plan-board {
+    flex: 1;
+    box-sizing: border-box;
+    padding: 25px;
+    border: 1px solid #d9dcee;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.plan-form h3, .plan-board h3 {
+    margin-top: 0;
+    color: #13255e;
+}
+
+.plan-form {
+    border-top: 4px solid #13255e;
+}
+
+.plan-board {
+    border-top: 4px solid #6a46a8;
+    background-color: #eceaf8;
+}
+
+.plan-form label {
+    margin-top: 16px;
+}
+
+.plan-form textarea {
+    resize: vertical;
+}
+
+/* One reminder in the list. */
+.plan-item {
+    border: 1px solid #d9dcee;
+    border-left: 4px solid #7d8fd6;
+    background-color: white;
+    padding: 16px;
+    margin: 18px 0;
+}
+
+.plan-item p {
+    overflow-wrap: break-word;
+}
+
+.plan-item h4 {
+    margin: 8px 0;
+}
+
+.completed h4 {
+    text-decoration: line-through;
+}
+
+#plan-feedback {
+    font-size: 13px;
+}
+
+/* Plain-text copy of the plan, hidden until the button is clicked. */
+#plan-text-area {
+    display: none;
+    margin-top: 20px;
+}
+
+#plan-text {
+    font-size: 12px;
+}
